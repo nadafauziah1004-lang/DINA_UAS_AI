@@ -1,0 +1,19 @@
+# Mengabaikan file environment (SANGAT PENTING: Menyembunyikan API Key)
+.env
+
+# Mengabaikan folder virtual environment Python
+venv/
+env/
+.venv/
+ENV/
+venv.bak/
+env.bak/
+
+# Mengabaikan file cache Python (agar repositori tetap bersih)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mengabaikan file sistem OS bawaan (opsional tapi disarankan)
+.DS_Store
+Thumbs.db
